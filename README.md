@@ -7,7 +7,7 @@
 *Building practical Windows desktop tools, and running [seerking.com](https://seerking.com) since 2010.*
 
 [![个人站](https://img.shields.io/badge/seerking.com-%E4%B8%AA%E4%BA%BA%E7%AB%99-2b2118?style=flat-square)](https://seerking.com)
-[![SnapTrans](https://img.shields.io/badge/SnapTrans-%E7%A7%92%E8%AF%91-a47148?style=flat-square)](https://github.com/seerking/SnapTrans/releases)
+[![Yida](https://img.shields.io/badge/Yida-%E8%AF%91%E8%BE%BE-a47148?style=flat-square)](https://github.com/seerking/Yida/releases)
 [![Stxt](https://img.shields.io/badge/Stxt-%E7%BC%96%E8%BE%91%E5%99%A8-57606a?style=flat-square)](https://github.com/seerking/Stxt/releases)
 
 </div>
@@ -16,7 +16,7 @@
 
 ##  关于我
 
--  正在做 **SnapTrans 秒译** 和 **Stxt**，两个自己每天在用的 Windows 桌面工具
+-  正在做 **Yida 译达** 和 **Stxt**，两个自己每天在用的 Windows 桌面工具
 -  关注 AI 工具怎么真正落到日常工作里，而不是停留在演示里
 -  个人站 [seerking.com](https://seerking.com) 从 2010 年维护至今
 -  做东西的偏好：**简洁、本地优先、数据自己掌控**，能离线就不依赖云端
@@ -27,7 +27,7 @@
 <tr>
 <td width="50%" valign="top">
 
-### [SnapTrans 秒译](https://github.com/seerking/SnapTrans)
+### [Yida 译达](https://github.com/seerking/Yida)
 
 Windows 截图即时翻译工具，看见什么译什么。
 
@@ -35,7 +35,7 @@ Windows 截图即时翻译工具，看见什么译什么。
 - 离线 RapidOCR，支持云端与本地模型
 - GitHub 账号登录，配置加密跨电脑同步
 
-`Tauri` `Rust` `React` · [下载](https://github.com/seerking/SnapTrans/releases)
+`Tauri` `Rust` `React` · [下载](https://github.com/seerking/Yida/releases)
 
 </td>
 <td width="50%" valign="top">
@@ -106,14 +106,14 @@ Windows 文本 / Markdown 编辑器，轻快但不简陋。
 
 ##  持续维护中
 
-- SnapTrans：让翻译只剩「选中 → 复制」两个动作
+- Yida：让翻译只剩「选中 → 复制」两个动作
 - Stxt：从编辑器慢慢长成文档工作台
 - seerking.com：设计语言统一中，作品入口补齐中
 
 ##  联系
 
 - 网站：[seerking.com](https://seerking.com)
-- 软件问题与建议：直接到对应仓库开 Issue，SnapTrans 和 Stxt 都在持续更新
+- 软件问题与建议：直接到对应仓库开 Issue，Yida 和 Stxt 都在持续更新
 
 <div align="center">
 
